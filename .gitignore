@@ -1,0 +1,8 @@
+state*.json
+logs/
+*.log
+*.eml
+*.csv
+.env
+__pycache__/
+*.pyc

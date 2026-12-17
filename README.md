@@ -3,7 +3,7 @@
 Инструмент на Python 3 (без сторонних зависимостей) для переноса писем из почты **VK WorkSpace (`biz.mail.ru`)** и **Mail.ru** на любой хостинг (Beget, Timeweb, Reg.ru, SprintHost, собственный VPS) **в обход закрытого IMAP** на бесплатном тарифе.
 
 > **Полная пошаговая инструкция с разбором тарифов, многопоточным переносом, настройкой MX / SPF / DKIM / DMARC и сверкой:**
-> [Бесплатный тариф VK WorkSpace (biz.mail.ru) перестаёт действовать: как перенести почту и все письма на хостинг без IMAP](https://wp.org.ru/wordpress/perenos-pochty-vk-workspace-mail-ru-na-hosting-bez-imap/)
+> [Бесплатный тариф VK WorkSpace (biz.mail.ru) перестаёт действовать: как перенести почту и все письма на хостинг без IMAP](https://wp.org.ru/administrirovanie/perenos-pochty-vk-workspace-mail-ru-na-hosting-bez-imap/)
 
 ---
 
@@ -86,7 +86,7 @@ IMAP_PASSWORD='ПАРОЛЬ_ОТ_ХОСТИНГА' python3 dedupe.py --host imap
 
 ## Подробная инструкция
 
-Полное руководство по переезду с VK WorkSpace (`biz.mail.ru`) на хостинг, включая настройку DNS (`MX`, `SPF`, `DKIM`, `DMARC`), досинхронизацию после смены MX и сравнение тарифов 2026 года, читайте в статье на сайте [wp.org.ru](https://wp.org.ru/wordpress/perenos-pochty-vk-workspace-mail-ru-na-hosting-bez-imap/).
+Полное руководство по переезду с VK WorkSpace (`biz.mail.ru`) на хостинг, включая настройку DNS (`MX`, `SPF`, `DKIM`, `DMARC`), досинхронизацию после смены MX и сравнение тарифов 2026 года, читайте в статье на сайте [wp.org.ru](https://wp.org.ru/administrirovanie/perenos-pochty-vk-workspace-mail-ru-na-hosting-bez-imap/).
 
 ## Лицензия
 
